@@ -26,4 +26,4 @@ O aplicativo funciona de forma **100% offline**.
 3. O aplicativo abrirá o Chrome integrado de forma automática para conectar ao SIAGE e validar a matrícula. Uma vez confirmada a validade, a interface do painel do professor é totalmente desbloqueada.
 4. Para conveniência, marque a opção **"Salvar login neste computador"** se desejar persistir suas credenciais no cofre seguro do sistema operacional (Windows Credential Manager).
 
-[text](https://estagiariosiage.vercel.app/)
+[Estagiário SIAGE - site](https://estagiariosiage.vercel.app/)
